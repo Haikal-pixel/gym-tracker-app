@@ -1,0 +1,143 @@
+<resources>
+    <!-- Umum -->
+    <string name="simpan">Simpan</string>
+    <string name="ok">OK</string>
+    <string name="hapus">Hapus</string>
+    <string name="buang">Buang</string>
+
+    <!-- Profil -->
+    <string name="edit_profil">Edit Profil</string>
+    <string name="data_diri">Data Diri</string>
+    <string name="info_tubuh">Info Tubuh</string>
+    <string name="rekor_pribadi">Rekor Pribadi</string>
+    <string name="rekor_kosong">Belum ada rekor. Catat latihan beban untuk mulai mengumpulkan rekor.</string>
+    <string name="pr_detail_format">%1$s kg × %2$d rep • est. 1RM %3$s kg</string>
+    <string name="stat_sesi">Sesi</string>
+    <string name="stat_streak">Hari beruntun</string>
+    <string name="stat_volume">Volume (kg)</string>
+    <string name="target_mingguan">Target Mingguan</string>
+    <string name="target_belum_diatur">Target belum diatur</string>
+    <string name="target_atur_info">Atur target latihan per minggu lewat Edit Profil.</string>
+    <string name="target_progres_format">%1$d / %2$d sesi minggu ini</string>
+    <string name="target_sisa_format">Tinggal %1$d sesi lagi minggu ini.</string>
+    <string name="target_tercapai">Target minggu ini tercapai. Mantap!</string>
+    <string name="info_tinggi">Tinggi Badan</string>
+    <string name="info_berat_sekarang">Berat Saat Ini</string>
+    <string name="info_berat_target">Berat Target</string>
+    <string name="info_bmi">BMI</string>
+    <string name="info_usia">Usia</string>
+    <string name="info_jenis_kelamin">Jenis Kelamin</string>
+    <string name="info_lokasi_gym">Lokasi Gym</string>
+    <string name="usia_format">%1$d tahun</string>
+    <string name="belum_diisi">Belum diisi</string>
+    <string name="bmi_kurus">Kurus</string>
+    <string name="bmi_normal">Normal</string>
+    <string name="bmi_berlebih">Berat berlebih</string>
+    <string name="bmi_obesitas">Obesitas</string>
+
+    <!-- Edit profil -->
+    <string name="tambah_foto">Tambah Foto</string>
+    <string name="ganti_foto">Ganti Foto</string>
+    <string name="hapus_foto">Hapus</string>
+    <string name="hint_bio">Bio singkat</string>
+    <string name="hint_gender">Jenis Kelamin</string>
+    <string name="hint_tanggal_lahir">Tanggal Lahir</string>
+    <string name="hint_tinggi">Tinggi Badan (cm)</string>
+    <string name="hint_berat_awal">Berat Awal (kg)</string>
+    <string name="hint_berat_target">Berat Target (kg)</string>
+    <string name="hint_tujuan">Tujuan Latihan</string>
+    <string name="hint_level">Level Pengalaman</string>
+    <string name="hint_target_mingguan">Target Latihan</string>
+    <string name="hint_lokasi_gym">Lokasi / Nama Gym</string>
+    <string name="profil_tersimpan">Profil berhasil disimpan</string>
+    <string name="error_simpan_profil">Gagal menyimpan profil</string>
+    <string name="error_nama_kosong">Nama tidak boleh kosong</string>
+    <string name="error_email_invalid">Format email tidak valid</string>
+    <string name="error_email_dipakai">Email sudah dipakai akun lain</string>
+    <string name="error_tinggi_invalid">Tinggi harus antara 100 dan 250 cm</string>
+    <string name="error_foto_gagal">Foto tidak bisa dibaca. Coba pilih foto lain.</string>
+    <string name="buang_perubahan_judul">Buang perubahan?</string>
+    <string name="buang_perubahan_pesan">Perubahan yang belum disimpan akan hilang.</string>
+    <string name="lanjut_edit">Lanjut edit</string>
+
+    <!-- Ganti password -->
+    <string name="ganti_password">Ganti Password</string>
+    <string name="hint_password_lama">Password lama</string>
+    <string name="hint_password_baru">Password baru</string>
+    <string name="hint_password_konfirmasi">Ulangi password baru</string>
+    <string name="error_password_lama_kosong">Password lama wajib diisi</string>
+    <string name="error_password_lama_salah">Password lama salah</string>
+    <string name="error_password_pendek">Password baru minimal 6 karakter</string>
+    <string name="error_password_tidak_sama">Konfirmasi password tidak sama</string>
+    <string name="password_berhasil_diganti">Password berhasil diganti</string>
+
+    <!-- Home -->
+    <string name="pengingat_target_format">Minggu ini: %1$d dari %2$d sesi. Streak %3$d hari.</string>
+    <string name="pengingat_tanpa_target_format">Streak latihanmu %1$d hari. Atur target mingguan di Profil.</string>
+
+    <!-- Mulai latihan -->
+    <string name="hint_nama_sesi">Nama sesi (opsional, mis. Push Day)</string>
+    <string name="daftar_latihan">Latihan</string>
+    <string name="pakai_template">Pakai template</string>
+    <string name="empty_latihan">Belum ada latihan. Tambahkan latihan atau pakai template.</string>
+    <string name="tambah_latihan">Tambah Latihan</string>
+    <string name="tambah_set">Tambah Set</string>
+    <string name="hapus_latihan">Hapus latihan</string>
+    <string name="kolom_set">SET</string>
+    <string name="kolom_kg">KG</string>
+    <string name="kolom_rep">REP</string>
+    <string name="kolom_menit">MENIT</string>
+    <string name="kolom_km">KM</string>
+    <string name="hint_kg">kg</string>
+    <string name="hint_menit">mnt</string>
+    <string name="hint_km">km</string>
+    <string name="terakhir_format">Terakhir: %1$s</string>
+    <string name="timer_mulai">Mulai</string>
+    <string name="timer_stop">Stop</string>
+    <string name="timer_lanjut">Lanjut</string>
+    <string name="timer_istirahat">Timer Istirahat</string>
+    <string name="rest_default">--:--</string>
+    <string name="rest_selesai">Selesai!</string>
+    <string name="rest_selesai_toast">Waktu istirahat selesai. Lanjut set berikutnya!</string>
+    <string name="rest_30">30d</string>
+    <string name="rest_60">60d</string>
+    <string name="rest_90">90d</string>
+    <string name="rest_120">2m</string>
+    <string name="rest_stop">Stop</string>
+    <string name="pilih_template">Pilih template</string>
+    <string name="pilih_latihan">Pilih latihan</string>
+    <string name="cari_latihan">Cari latihan</string>
+    <string name="kategori_semua">Semua</string>
+    <string name="latihan_tidak_ditemukan">Latihan tidak ditemukan</string>
+    <string name="latihan_baru_tombol">Buat latihan baru</string>
+    <string name="latihan_baru">Latihan baru</string>
+    <string name="hint_nama_latihan">Nama latihan</string>
+    <string name="hint_kelompok_otot">Kelompok otot</string>
+    <string name="hint_peralatan">Peralatan</string>
+    <string name="error_nama_latihan_kosong">Nama latihan wajib diisi</string>
+    <string name="error_latihan_sudah_ada">Latihan dengan nama ini sudah ada</string>
+    <string name="error_latihan_kosong">Tambahkan minimal satu latihan</string>
+    <string name="error_latihan_tanpa_set">%1$s belum punya set</string>
+    <string name="error_repetisi_latihan">Repetisi set ke-%1$d pada %2$s belum diisi</string>
+    <string name="error_beban_latihan">Beban set ke-%1$d pada %2$s tidak valid</string>
+    <string name="error_menit_kardio">Durasi %1$s belum diisi</string>
+    <string name="error_jarak_kardio">Jarak %1$s tidak valid</string>
+    <string name="buang_latihan_judul">Buang latihan ini?</string>
+    <string name="buang_latihan_pesan">Latihan yang sudah kamu isi belum disimpan dan akan hilang.</string>
+    <string name="lanjut_latihan">Lanjut latihan</string>
+    <string name="hasil_durasi">Durasi: %1$d menit</string>
+    <string name="hasil_set">Total set: %1$d</string>
+    <string name="hasil_volume">Volume: %1$s kg</string>
+    <string name="hasil_kalori">Estimasi kalori: %1$d kkal</string>
+    <string name="hasil_rekor_baru">Rekor baru!</string>
+
+    <!-- Riwayat -->
+    <string name="sesi_default_nama">Sesi Latihan</string>
+    <string name="volume">Volume</string>
+    <string name="jumlah_set">Set</string>
+    <string name="format_volume">%1$s Kg</string>
+    <string name="ulangi_latihan">Ulangi Latihan Ini</string>
+    <string name="hapus_sesi_judul">Hapus sesi ini?</string>
+    <string name="hapus_sesi_pesan">Sesi dan seluruh set di dalamnya akan dihapus permanen.</string>
+    <string name="sesi_dihapus">Sesi dihapus</string>
+</resources>

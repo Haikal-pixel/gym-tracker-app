@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">gym-app</string>
+
+    <!-- Splash -->
+    <string name="splash_title">Workout Tracker</string>
+
+    <!-- Login -->
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_subtitle">Masuk untuk melanjutkan latihanmu</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="belum_punya_akun">Belum punya akun? <u>Daftar di sini</u></string>
+
+    <!-- Register -->
+    <string name="create_account">Create Account</string>
+    <string name="register_subtitle">Buat akun untuk mulai melacak latihanmu</string>
+    <string name="hint_nama">Nama Lengkap</string>
+    <string name="btn_register">Daftar</string>
+    <string name="sudah_punya_akun">Sudah punya akun? <u>Masuk di sini</u></string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Dashboard / Home -->
+    <string name="greeting_format">Halo, %1$s!</string>
+    <string name="greeting_subtitle">Semangat latihan hari ini!</string>
+    <string name="notification">Notifikasi</string>
+    <string name="total_kcal_preview">125.40</string>
+    <string name="kcal">Kcal</string>
+    <string name="durasi">Durasi</string>
+    <string name="kalori">Kalori</string>
+    <string name="beban">Beban</string>
+    <string name="workout_type">Workout Type</string>
+    <string name="cardio">Cardio</string>
+    <string name="strength">Strength</string>
+    <string name="running">Running</string>
+    <string name="value_durasi_default">0 min</string>
+    <string name="value_kalori_default">0 kkal</string>
+    <string name="value_beban_default">0 kg</string>
+    <string name="placeholder_coming_soon">Fitur ini segera hadir.</string>
+
+    <!-- Mulai Latihan -->
+    <string name="title_mulai_latihan">Mulai Latihan</string>
+    <string name="back">Kembali</string>
+    <string name="hint_tanggal">Tanggal</string>
+    <string name="hint_durasi">Durasi (menit)</string>
+    <string name="hint_catatan">Catatan (opsional)</string>
+    <string name="set_latihan">Set Latihan</string>
+    <string name="empty_set_latihan">Belum ada set latihan. Tambahkan minimal satu set.</string>
+    <string name="tambah_set_latihan">Tambah Set Latihan</string>
+    <string name="simpan_latihan">Simpan Latihan</string>
+    <string name="hint_repetisi">Rep</string>
+    <string name="hint_beban">Kg</string>
+    <string name="hapus_set">Hapus set</string>
+    <string name="latihan_tersimpan">Latihan berhasil disimpan!</string>
+
+    <!-- Validasi Mulai Latihan -->
+    <string name="error_tanggal_kosong">Tanggal wajib diisi</string>
+    <string name="error_durasi_kosong">Durasi wajib diisi</string>
+    <string name="error_durasi_invalid">Durasi harus lebih dari 0</string>
+    <string name="error_set_kosong">Tambahkan minimal satu set latihan</string>
+    <string name="error_master_kosong">Data master latihan belum tersedia</string>
+    <string name="error_repetisi_set">Repetisi set ke-%1$d belum diisi</string>
+    <string name="error_beban_set">Beban set ke-%1$d tidak valid</string>
+    <string name="error_simpan_sesi">Gagal menyimpan sesi latihan</string>
+    <string name="error_user_tidak_ditemukan">Sesi login tidak ditemukan. Silakan login ulang.</string>
+
+    <!-- Riwayat Latihan -->
+    <string name="riwayat_latihan">Riwayat Latihan</string>
+    <string name="belum_ada_riwayat">Belum ada riwayat latihan.</string>
+    <string name="detail_latihan">Detail Latihan</string>
+    <string name="tanggal">Tanggal</string>
+    <string name="total_kalori">Total Kalori</string>
+    <string name="daftar_set">Daftar Set</string>
+    <string name="belum_ada_detail">Belum ada detail latihan.</string>
+    <string name="sesi_tidak_ditemukan">Data sesi tidak ditemukan.</string>
+    <string name="format_menit">%1$d Menit</string>
+    <string name="format_kalori">%1$d Kkal</string>
+    <string name="detail_set_format">Set %1$d - %2$s - %3$d Rep - %4$s Kg</string>
+
+    <!-- Statistik / Progres -->
+    <string name="statistik_latihan">Statistik Latihan</string>
+    <string name="sesi">Sesi</string>
+    <string name="beban_kg">Beban (Kg)</string>
+    <string name="kalori_7_hari">Kalori 7 Hari Terakhir</string>
+    <string name="progres_berat_badan">Progres Berat Badan</string>
+    <string name="hint_berat_baru">Berat Badan (Kg)</string>
+    <string name="update_berat">Update Berat</string>
+    <string name="berat_tersimpan">Berat badan berhasil diperbarui!</string>
+    <string name="error_berat_kosong">Berat badan wajib diisi</string>
+    <string name="error_berat_invalid">Berat badan tidak valid</string>
+    <string name="error_simpan_berat">Gagal menyimpan berat badan</string>
+    <string name="belum_ada_data_berat">Belum ada data berat badan</string>
+
+    <!-- Profile -->
+    <string name="foto_profil">Foto Profil</string>
+    <string name="tinggi_badan">Tinggi Badan</string>
+    <string name="berat_awal">Berat Awal</string>
+    <string name="logout">Logout</string>
+    <string name="logout_konfirmasi">Yakin mau logout?</string>
+    <string name="ya">Ya</string>
+    <string name="batal">Batal</string>
+    <string name="profile_tidak_ditemukan">Data profil tidak ditemukan.</string>
+</resources>

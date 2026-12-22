@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Workout Tracker Palette -->
+    <color name="bg_main">#F8F9FA</color>
+    <color name="coral">#FF6B6B</color>
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_muted">#888888</color>
+
+    <!-- Coral variants -->
+    <color name="coral_soft">#FFF0F0</color>
+    <color name="coral_light">#FFA8A8</color>
+    <color name="coral_pale">#FFD3D3</color>
+    <color name="divider">#EEEEEE</color>
+</resources>
